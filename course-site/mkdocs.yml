@@ -1,6 +1,6 @@
 site_name: Использование ИИ в различных индустриях
 site_description: Открытый курс о том, как ИИ работает в реальных отраслях — слайды и разбор к ним.
-site_url: https://ai-usage-lessons.pages.dev
+site_url: https://lessons.tellian.io/
 docs_dir: docs
 # copyright появится позже; язык по умолчанию — RU (EN подтянется upstream)
 
@@ -81,6 +81,12 @@ nav:
       - lectures/lec-07.md
       - lectures/lec-08.md
       - lectures/lec-09.md
+      - lectures/lec-10.md
+      - lectures/lec-11.md
+      - lectures/lec-12.md
+      - lectures/lec-13.md
+      - lectures/lec-14.md
+      - lectures/lec-15.md
   - Семинары:
       - seminars/sem-01.md
       - seminars/sem-02.md
@@ -92,3 +98,7 @@ nav:
       - seminars/sem-08.md
       - seminars/sem-09.md
       - seminars/sem-10.md
+      - seminars/sem-11.md
+      - seminars/sem-12.md
+      - seminars/sem-13.md
+      - seminars/sem-14.md

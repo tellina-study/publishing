@@ -32,7 +32,7 @@ import yaml
 
 import sync_lectures as L
 
-SEMINARS = ["sem-01", "sem-02", "sem-03", "sem-04", "sem-05", "sem-06", "sem-07", "sem-08", "sem-09", "sem-10"]
+SEMINARS = [f"sem-{n:02d}" for n in range(1, 15)]
 LANGS = ["ru", "en"]
 SEM_MANIFEST = L.DOCS / ".seminars-manifest.json"
 

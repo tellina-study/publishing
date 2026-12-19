@@ -6,7 +6,7 @@ kind: infra
 channels: []
 status: in-progress
 branch: kb-course-site-use-46
-worktree: /home/levko/publishing-wt
+worktree: /home/levko/publishing
 issue: 46
 ---
 

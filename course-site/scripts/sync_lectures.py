@@ -41,8 +41,8 @@ DEFAULT_LESSONS = Path(os.environ.get(
 ))
 PROOF_LECTURES = ["lec-01", "lec-08", "lec-10", "lec-13"]  # по одному на диалект
 ALL_LECTURES = [f"lec-{n:02d}" for n in range(1, 18) if n != 16]  # lec-01…17, нет lec-16
-# published (publication-config: status=published) — чистые + двуязычные; 05..17 = draft (пауза)
-PUBLISHED = ["lec-01", "lec-02", "lec-03", "lec-04", "lec-05", "lec-06", "lec-07", "lec-08", "lec-09"]
+# Текущий публичный набор: ранее опубликованные 01–09 и запрошенные 10–15.
+PUBLISHED = [f"lec-{n:02d}" for n in range(1, 16)]
 
 # lec-08 (issue #301, переработка v5): контент переехал в подкаталог rework-v5/, дек —
 # в rework-v5/deck/ (слайды и rendered/ остались в корне содержимого), рендер с суффиксом
