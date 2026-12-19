@@ -1,0 +1,104 @@
+site_name: Использование ИИ в различных индустриях
+site_description: Открытый курс о том, как ИИ работает в реальных отраслях — слайды и разбор к ним.
+site_url: https://lessons.tellian.io/
+docs_dir: docs
+# copyright появится позже; язык по умолчанию — RU (EN подтянется upstream)
+
+theme:
+  name: material
+  language: ru
+  custom_dir: overrides
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - toc.follow          # правый TOC = навигатор по слайдам внутри лекции
+    - search.suggest
+    - search.highlight
+    - content.tooltips
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Тёмная тема
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Светлая тема
+
+plugins:
+  - search:
+      lang:
+        - ru
+        - en
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      languages:
+        - locale: ru
+          default: true
+          name: Русский
+          build: true
+          site_name: "Использование ИИ в различных индустриях"
+        - locale: en
+          name: English
+          build: true
+          site_name: "AI Across Industries"
+          nav_translations:
+            Курс: Course
+            Лекции: Lectures
+            Семинары: Seminars
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - attr_list        # {#s-01} — якоря слайдов
+  - md_in_html
+  - tables
+  - admonition
+  - pymdownx.details
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+nav:
+  - Курс: index.md
+  - Лекции:
+      - lectures/lec-01.md
+      - lectures/lec-02.md
+      - lectures/lec-03.md
+      - lectures/lec-04.md
+      - lectures/lec-05.md
+      - lectures/lec-06.md
+      - lectures/lec-07.md
+      - lectures/lec-08.md
+      - lectures/lec-09.md
+      - lectures/lec-10.md
+      - lectures/lec-11.md
+      - lectures/lec-12.md
+      - lectures/lec-13.md
+      - lectures/lec-14.md
+      - lectures/lec-15.md
+  - Семинары:
+      - seminars/sem-01.md
+      - seminars/sem-02.md
+      - seminars/sem-03.md
+      - seminars/sem-04.md
+      - seminars/sem-05.md
+      - seminars/sem-06.md
+      - seminars/sem-07.md
+      - seminars/sem-08.md
+      - seminars/sem-09.md
+      - seminars/sem-10.md
+      - seminars/sem-11.md
+      - seminars/sem-12.md
+      - seminars/sem-13.md
+      - seminars/sem-14.md
